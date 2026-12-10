@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "mode": "historical_paper_replay",
+  "initial_per_strategy": 500,
+  "start": "2026-12-10",
+  "target_days": 5,
+  "completed_days": [],
+  "blocked": [
+    {
+      "date": "2026-12-10",
+      "missing": [
+        "overnight",
+        "premarket",
+        "regular",
+        "aftermarket"
+      ]
+    }
+  ],
+  "results": {
+    "A": {
+      "0.002": {
+        "pnl": 0,
+        "equity": 500,
+        "trades": 0,
+        "wins": 0,
+        "drawdown": 0,
+        "fees": 0,
+        "rows": [],
+        "ledger": []
+      },
+      "0.003": {
+        "pnl": 0,
+        "equity": 500,
+        "trades": 0,
+        "wins": 0,
+        "drawdown": 0,
+        "fees": 0,
+        "rows": [],
+        "ledger": []
+      },
+      "0.004": {
+        "pnl": 0,
+        "equity": 500,
+        "trades": 0,
+        "wins": 0,
+        "drawdown": 0,
+        "fees": 0,
+        "rows": [],
+        "ledger": []
+      },
+      "0.006": {
+        "pnl": 0,
+        "equity": 500,
+        "trades": 0,
+        "wins": 0,
+        "drawdown": 0,
+        "fees": 0,
+        "rows": [],
+        "ledger": []
+      }
+    },
+    "B": {
+      "0.002": {
+        "pnl": 0,
+        "equity": 500,
+        "trades": 0,
+        "wins": 0,
+        "drawdown": 0,
+        "fees": 0,
+        "rows": [],
+        "ledger": []
+      },
+      "0.003": {
+        "pnl": 0,
+        "equity": 500,
+        "trades": 0,
+        "wins": 0,
+        "drawdown": 0,
+        "fees": 0,
+        "rows": [],
+        "ledger": []
+      },
+      "0.004": {
+        "pnl": 0,
+        "equity": 500,
+        "trades": 0,
+        "wins": 0,
+        "drawdown": 0,
+        "fees": 0,
+        "rows": [],
+        "ledger": []
+      },
+      "0.006": {
+        "pnl": 0,
+        "equity": 500,
+        "trades": 0,
+        "wins": 0,
+        "drawdown": 0,
+        "fees": 0,
+        "rows": [],
+        "ledger": []
+      }
+    },
+    "C": {
+      "0.002": {
+        "pnl": 0,
+        "equity": 500,
+        "trades": 0,
+        "wins": 0,
+        "drawdown": 0,
+        "fees": 0,
+        "rows": [],
+        "ledger": []
+      },
+      "0.003": {
+        "pnl": 0,
+        "equity": 500,
+        "trades": 0,
+        "wins": 0,
+        "drawdown": 0,
+        "fees": 0,
+        "rows": [],
+        "ledger": []
+      },
+      "0.004": {
+        "pnl": 0,
+        "equity": 500,
+        "trades": 0,
+        "wins": 0,
+        "drawdown": 0,
+        "fees": 0,
+        "rows": [],
+        "ledger": []
+      },
+      "0.006": {
+        "pnl": 0,
+        "equity": 500,
+        "trades": 0,
+        "wins": 0,
+        "drawdown": 0,
+        "fees": 0,
+        "rows": [],
+        "ledger": []
+      }
+    }
+  },
+  "detail_private": true
+}
