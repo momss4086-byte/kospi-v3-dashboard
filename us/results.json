@@ -9,13 +9,16 @@
     {
       "date": "2026-12-10",
       "session": "overnight"
+    },
+    {
+      "date": "2026-12-10",
+      "session": "premarket"
     }
   ],
   "blocked": [
     {
       "date": "2026-12-10",
       "missing": [
-        "premarket",
         "regular",
         "aftermarket"
       ]
@@ -25,69 +28,93 @@
   "results": {
     "A": {
       "0.002": {
-        "pnl": 0,
-        "equity": 500,
-        "trades": 0,
+        "pnl": -5.04,
+        "equity": 494.96,
+        "trades": 2,
         "wins": 0,
-        "drawdown": 0,
-        "fees": 0,
+        "drawdown": 6.13,
+        "fees": 1.99,
         "rows": [
           {
             "date": "2026-12-10",
             "session": "overnight",
             "pnl": 0,
             "equity": 500
+          },
+          {
+            "date": "2026-12-10",
+            "session": "premarket",
+            "pnl": -5.04,
+            "equity": 494.96
           }
         ],
         "ledger": []
       },
       "0.003": {
-        "pnl": 0,
-        "equity": 500,
-        "trades": 0,
+        "pnl": -6.03,
+        "equity": 493.97,
+        "trades": 2,
         "wins": 0,
-        "drawdown": 0,
-        "fees": 0,
+        "drawdown": 7.12,
+        "fees": 2.98,
         "rows": [
           {
             "date": "2026-12-10",
             "session": "overnight",
             "pnl": 0,
             "equity": 500
+          },
+          {
+            "date": "2026-12-10",
+            "session": "premarket",
+            "pnl": -6.03,
+            "equity": 493.97
           }
         ],
         "ledger": []
       },
       "0.004": {
-        "pnl": 0,
-        "equity": 500,
-        "trades": 0,
+        "pnl": -7.02,
+        "equity": 492.98,
+        "trades": 2,
         "wins": 0,
-        "drawdown": 0,
-        "fees": 0,
+        "drawdown": 8.11,
+        "fees": 3.98,
         "rows": [
           {
             "date": "2026-12-10",
             "session": "overnight",
             "pnl": 0,
             "equity": 500
+          },
+          {
+            "date": "2026-12-10",
+            "session": "premarket",
+            "pnl": -7.02,
+            "equity": 492.98
           }
         ],
         "ledger": []
       },
       "0.006": {
-        "pnl": 0,
-        "equity": 500,
-        "trades": 0,
+        "pnl": -9.01,
+        "equity": 490.99,
+        "trades": 2,
         "wins": 0,
-        "drawdown": 0,
-        "fees": 0,
+        "drawdown": 10.09,
+        "fees": 5.96,
         "rows": [
           {
             "date": "2026-12-10",
             "session": "overnight",
             "pnl": 0,
             "equity": 500
+          },
+          {
+            "date": "2026-12-10",
+            "session": "premarket",
+            "pnl": -9.01,
+            "equity": 490.99
           }
         ],
         "ledger": []
@@ -95,69 +122,93 @@
     },
     "B": {
       "0.002": {
-        "pnl": 0,
-        "equity": 500,
-        "trades": 0,
+        "pnl": -5.04,
+        "equity": 494.96,
+        "trades": 2,
         "wins": 0,
-        "drawdown": 0,
-        "fees": 0,
+        "drawdown": 6.13,
+        "fees": 1.99,
         "rows": [
           {
             "date": "2026-12-10",
             "session": "overnight",
             "pnl": 0,
             "equity": 500
+          },
+          {
+            "date": "2026-12-10",
+            "session": "premarket",
+            "pnl": -5.04,
+            "equity": 494.96
           }
         ],
         "ledger": []
       },
       "0.003": {
-        "pnl": 0,
-        "equity": 500,
-        "trades": 0,
+        "pnl": -6.03,
+        "equity": 493.97,
+        "trades": 2,
         "wins": 0,
-        "drawdown": 0,
-        "fees": 0,
+        "drawdown": 7.12,
+        "fees": 2.98,
         "rows": [
           {
             "date": "2026-12-10",
             "session": "overnight",
             "pnl": 0,
             "equity": 500
+          },
+          {
+            "date": "2026-12-10",
+            "session": "premarket",
+            "pnl": -6.03,
+            "equity": 493.97
           }
         ],
         "ledger": []
       },
       "0.004": {
-        "pnl": 0,
-        "equity": 500,
-        "trades": 0,
+        "pnl": -7.02,
+        "equity": 492.98,
+        "trades": 2,
         "wins": 0,
-        "drawdown": 0,
-        "fees": 0,
+        "drawdown": 8.11,
+        "fees": 3.98,
         "rows": [
           {
             "date": "2026-12-10",
             "session": "overnight",
             "pnl": 0,
             "equity": 500
+          },
+          {
+            "date": "2026-12-10",
+            "session": "premarket",
+            "pnl": -7.02,
+            "equity": 492.98
           }
         ],
         "ledger": []
       },
       "0.006": {
-        "pnl": 0,
-        "equity": 500,
-        "trades": 0,
+        "pnl": -9.01,
+        "equity": 490.99,
+        "trades": 2,
         "wins": 0,
-        "drawdown": 0,
-        "fees": 0,
+        "drawdown": 10.09,
+        "fees": 5.96,
         "rows": [
           {
             "date": "2026-12-10",
             "session": "overnight",
             "pnl": 0,
             "equity": 500
+          },
+          {
+            "date": "2026-12-10",
+            "session": "premarket",
+            "pnl": -9.01,
+            "equity": 490.99
           }
         ],
         "ledger": []
@@ -165,69 +216,93 @@
     },
     "C": {
       "0.002": {
-        "pnl": 0,
-        "equity": 500,
-        "trades": 0,
+        "pnl": -5.04,
+        "equity": 494.96,
+        "trades": 2,
         "wins": 0,
-        "drawdown": 0,
-        "fees": 0,
+        "drawdown": 6.13,
+        "fees": 1.99,
         "rows": [
           {
             "date": "2026-12-10",
             "session": "overnight",
             "pnl": 0,
             "equity": 500
+          },
+          {
+            "date": "2026-12-10",
+            "session": "premarket",
+            "pnl": -5.04,
+            "equity": 494.96
           }
         ],
         "ledger": []
       },
       "0.003": {
-        "pnl": 0,
-        "equity": 500,
-        "trades": 0,
+        "pnl": -6.03,
+        "equity": 493.97,
+        "trades": 2,
         "wins": 0,
-        "drawdown": 0,
-        "fees": 0,
+        "drawdown": 7.12,
+        "fees": 2.98,
         "rows": [
           {
             "date": "2026-12-10",
             "session": "overnight",
             "pnl": 0,
             "equity": 500
+          },
+          {
+            "date": "2026-12-10",
+            "session": "premarket",
+            "pnl": -6.03,
+            "equity": 493.97
           }
         ],
         "ledger": []
       },
       "0.004": {
-        "pnl": 0,
-        "equity": 500,
-        "trades": 0,
+        "pnl": -7.02,
+        "equity": 492.98,
+        "trades": 2,
         "wins": 0,
-        "drawdown": 0,
-        "fees": 0,
+        "drawdown": 8.11,
+        "fees": 3.98,
         "rows": [
           {
             "date": "2026-12-10",
             "session": "overnight",
             "pnl": 0,
             "equity": 500
+          },
+          {
+            "date": "2026-12-10",
+            "session": "premarket",
+            "pnl": -7.02,
+            "equity": 492.98
           }
         ],
         "ledger": []
       },
       "0.006": {
-        "pnl": 0,
-        "equity": 500,
-        "trades": 0,
+        "pnl": -9.01,
+        "equity": 490.99,
+        "trades": 2,
         "wins": 0,
-        "drawdown": 0,
-        "fees": 0,
+        "drawdown": 10.09,
+        "fees": 5.96,
         "rows": [
           {
             "date": "2026-12-10",
             "session": "overnight",
             "pnl": 0,
             "equity": 500
+          },
+          {
+            "date": "2026-12-10",
+            "session": "premarket",
+            "pnl": -9.01,
+            "equity": 490.99
           }
         ],
         "ledger": []
